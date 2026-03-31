@@ -1,0 +1,14 @@
+{
+  "image": "data/test.jpg",
+  "predicted_class": 2,
+  "probability": 0.65,
+  "features": {
+    "area_ratio": 0.0551605224609375,
+    "width": 254,
+    "height": 254,
+    "aspect_ratio": 0.9999999960629922,
+    "contrast": 0.0,
+    "energy": 0.0,
+    "homogeneity": 0.0
+  }
+}
