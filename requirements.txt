@@ -1,0 +1,9 @@
+numpy==1.24.3
+opencv-python==4.9.0.80
+scikit-image==0.22.0
+scikit-learn==1.4.2
+tensorflow==2.15.0
+matplotlib==3.8.0
+pandas==2.0.3
+flake8==7.0.0
+pylint==3.0.3

@@ -3,10 +3,10 @@
 Предсказанный класс: 2
 Вероятность: 0.650
 Признаки:
-  area_ratio: 0.0551605224609375
-  width: 254
-  height: 254
-  aspect_ratio: 0.9999999960629922
+  area_ratio: 0.0035400390625
+  width: 246
+  height: 0
+  aspect_ratio: 246000000.0
   contrast: 0.0
   energy: 0.0
   homogeneity: 0.0
